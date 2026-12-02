@@ -1,8 +1,8 @@
 {
-  "lastSuccessfulCheckUtc": "2026-12-02T14:37:46.977Z",
-  "upstreamUpdatedAt": "2026-11-29T06:59:57.143Z",
-  "cardCount": 2245,
-  "dataSha256": "a0fc14307c87dfc4d193883cc5e2c6bbd8bbc5d0a838fcbe63b090efbcdc0ab1",
+  "lastSuccessfulCheckUtc": "2026-12-02T15:24:11.940Z",
+  "upstreamUpdatedAt": "2026-12-02T10:20:56.661Z",
+  "cardCount": 2293,
+  "dataSha256": "a2bf92098615c7dd6991b4e87008ddf894a0fec78f7154a2eac0b8bb4b5c2e9c",
   "summaryFile": "cards-index-summary.json",
   "indexFile": "cards-index.json"
 }
