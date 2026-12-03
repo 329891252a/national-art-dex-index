@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T10:20:56.661Z",
+  "updatedAt": "2026-12-03T15:17:21.311Z",
   "dataSha256": "a2bf92098615c7dd6991b4e87008ddf894a0fec78f7154a2eac0b8bb4b5c2e9c",
   "cardCount": 2293,
   "columns": ["printingId","nationalDexNumbers","namesZhHant","cardNumber","rarity","language","setCode","illustrationId","releaseDate","sourceUrl","bilingualStatus","dexConfirmed"],
