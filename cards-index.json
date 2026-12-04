@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T16:08:43.092Z",
-  "dataSha256": "7c9a6ad33d0e22696f44e9d855d10220c3d2b37b216945879ca2c609965b7d1c",
+  "updatedAt": "2026-12-04T16:22:57.258Z",
+  "dataSha256": "c34be4700bddd4d70a464ededdfd09584459378d87af7ccbe0dfe92d79b596c0",
   "cardCount": 2325,
   "columns": ["printingId","nationalDexNumbers","namesZhHant","cardNumber","rarity","language","setCode","illustrationId","releaseDate","sourceUrl","bilingualStatus","dexConfirmed"],
   "expansions": {
     "zh-tw:M7": {"name":"波導探求者","releaseType":"dated","releaseSource":"https://asia.pokemon-card.com/tw/archive/special/card/m7/"},
-    "ja:M7": {"name":"ハドウシーカー","releaseType":"dated","releaseSource":"https://www.pokemon-card.com/ex/m7/"},
+    "ja:M7": {"name":"波導探求者","releaseType":"dated","releaseSource":"https://www.pokemon-card.com/ex/m7/"},
     "ja:M6A": {"name":"30th CELEBRATION","releaseType":"dated","releaseSource":"https://www.30th.pokemon-card.com/product/m6a"},
     "zh-tw:M6A": {"name":"30th CELEBRATION","releaseType":"dated","releaseSource":"https://asia.pokemon-card.com/tw/card-search/"},
     "ja:MF": {"name":"30th CELEBRATION頂級牌組組合 太陽伊布・月亮伊布","releaseType":"dated","releaseSource":"https://www.pokemon-card.com/info/index.html"},
